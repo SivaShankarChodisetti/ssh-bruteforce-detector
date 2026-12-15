@@ -262,7 +262,7 @@ We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.
 
 ### Development Setup
 ```bash
-git clone https://github.com/yourusername/ssh-bruteforce-detector.git
+git clone https://github.com/SivaShankarChodisetti/ssh-bruteforce-detector.git
 cd ssh-bruteforce-detector
 
 # Install development dependencies
