@@ -49,14 +49,14 @@ A powerful Python-based cybersecurity tool for detecting SSH brute force attacks
 
 ### Method 1: Clone Repository
 ```bash
-git clone https://github.com/yourusername/ssh-bruteforce-detector.git
+git clone https://github.com/SivaShankarChodisetti/ssh-bruteforce-detector.git
 cd ssh-bruteforce-detector
 chmod +x bruteforce_detector.py
 ```
 
 ### Method 2: Direct Download
 ```bash
-wget https://raw.githubusercontent.com/yourusername/ssh-bruteforce-detector/main/bruteforce_detector.py
+wget https://raw.githubusercontent.com/SivaShankarChodisetti/ssh-bruteforce-detector/main/bruteforce_detector.py
 chmod +x bruteforce_detector.py
 ```
 
@@ -294,11 +294,14 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **OSSEC/Wazuh** - Log analysis techniques
 - **Security Community** - Best practices and regex patterns
 
-## 📞 Support & Contact
+## Support & Contact
 
-- **GitHub Issues**: [Report bugs or request features](https://github.com/yourusername/ssh-bruteforce-detector/issues)
-- **Documentation**: [Wiki](https://github.com/yourusername/ssh-bruteforce-detector/wiki)
-- **Security Issues**: Please report privately to [security@yourproject.com]
+For questions, bug reports, feature requests,
+or general feedback, please open an issue
+through the [GitHub Issues](https://github.com/SivaShankarChodisetti/ssh-bruteforce-detector/issues) page.
+
+Contributions and suggestions for improving
+this project are welcome.
 
 ---
 
